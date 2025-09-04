@@ -66,29 +66,18 @@ export function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projectsData.map((project) => (
             <Card key={project.title} className="flex flex-col overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
-              <CardHeader className="p-0">
-                <div className="relative h-48 w-full">
-                  <Image
-                    src={project.imageUrl}
-                    alt={project.title}
-                    width={600}
-                    height={400}
-                    className="object-cover"
-                    data-ai-hint={project.imageHint}
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  />
-                </div>
-              </CardHeader>
-              <CardContent className="p-6 flex-grow">
+              <CardHeader>
                 <CardTitle className="font-headline mb-2">{project.title}</CardTitle>
                 <CardDescription className="text-foreground/80">{project.description}</CardDescription>
-              </CardContent>
-              <CardFooter className="p-6 pt-0 flex flex-col items-start">
-                <div className="flex flex-wrap gap-2 mb-4">
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <div className="flex flex-wrap gap-2">
                   {project.tags.map(tag => (
                     <Badge key={tag} variant="outline">{tag}</Badge>
                   ))}
                 </div>
+              </CardContent>
+              <CardFooter>
                 <Button asChild variant="outline" size="sm">
                   <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                     <Github className="mr-2 h-4 w-4" />
