@@ -5,26 +5,9 @@ import Image from 'next/image';
 import { Github, Linkedin, Mail, Phone, MapPin, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
-import { generateAboutMeAction } from '@/app/actions';
 
 export function Hero() {
-  const [aboutMe, setAboutMe] = useState('');
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    async function generateAboutMe() {
-      try {
-        const text = await generateAboutMeAction();
-        setAboutMe(text);
-      } catch (error) {
-        console.error(error);
-        setAboutMe('Error generating about me section.');
-      } finally {
-        setIsLoading(false);
-      }
-    }
-    generateAboutMe();
-  }, []);
+  const aboutMe = "Motivated Software Engineer with a strong foundation in backend and full-stack development, passionate about building scalable applications and secure systems. Skilled in Python (Flask, Django), JavaScript (React), SQL, and API development. Experienced in collaborating on academic, personal, and internship projects. Currently pursuing opportunities to grow as a developer while exploring advanced cybersecurity solutions.";
   
   const personalInfo = {
     name: 'Denning Gichaba Ndege',
@@ -70,17 +53,9 @@ export function Hero() {
           </div>
           <div className="md:col-span-2">
             <h2 className="text-3xl font-headline font-bold mb-6 text-primary">About Me</h2>
-            {isLoading ? (
-              <div className="space-y-2">
-                <Skeleton className="h-4 w-full" />
-                <Skeleton className="h-4 w-full" />
-                <Skeleton className="h-4 w-[75%]" />
-              </div>
-            ) : (
-              <p className="text-lg text-foreground/80 leading-relaxed">
-                {aboutMe}
-              </p>
-            )}
+            <p className="text-lg text-foreground/80 leading-relaxed">
+              {aboutMe}
+            </p>
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
                 <div className="flex items-center gap-3">
                     <Mail className="w-5 h-5 text-primary"/>
