@@ -43,9 +43,10 @@ export function Hero() {
           <div className="md:col-span-1 flex flex-col items-center text-center">
             <div className="relative w-48 h-48 md:w-60 md:h-60 mb-6">
               <Image
-                src="https://picsum.photos/seed/laptop-code/300/300"
+                src="https://images.unsplash.com/photo-1529429612779-c8e40ef2f36d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29kZSUyMG9uJTIwc2NyZWVufGVufDB8fDB8fHww"
                 alt={personalInfo.name}
-                fill
+                width={300}
+                height={300}
                 className="rounded-full object-cover border-4 border-primary/50 shadow-lg"
                 data-ai-hint="laptop code"
               />
