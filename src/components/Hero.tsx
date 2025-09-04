@@ -43,11 +43,11 @@ export function Hero() {
           <div className="md:col-span-1 flex flex-col items-center text-center">
             <div className="relative w-48 h-48 md:w-60 md:h-60 mb-6">
               <Image
-                src="https://picsum.photos/300/300"
+                src="https://picsum.photos/seed/laptop-code/300/300"
                 alt={personalInfo.name}
                 fill
                 className="rounded-full object-cover border-4 border-primary/50 shadow-lg"
-                data-ai-hint="professional portrait"
+                data-ai-hint="laptop code"
               />
             </div>
             <h1 className="text-3xl md:text-4xl font-headline font-bold text-foreground">{personalInfo.name}</h1>
