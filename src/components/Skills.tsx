@@ -4,7 +4,7 @@ import { Code, Database, Server, Globe, ShieldCheck, PenTool, GitBranch } from "
 
 const skillsData = {
   "Programming Languages": { icon: <Code className="w-6 h-6 text-primary" />, list: ["Python", "JavaScript", "SQL", "PHP"] },
-  "Frameworks & Libraries": { icon: <Server className="w-6 h-6 text-primary" />, list: ["Django", "Flask", "React", "Laravel"] },
+  "Frameworks & Libraries": { icon: <Server className="w-6 h-6 text-primary" />, list: ["Django", "Flask", "React", "Yii", "Laravel"] },
   "Databases": { icon: <Database className="w-6 h-6 text-primary" />, list: ["PostgreSQL", "MySQL", "SQLite", "MongoDB"] },
   "Web Technologies": { icon: <Globe className="w-6 h-6 text-primary" />, list: ["HTML5", "CSS3", "REST APIs", "JSON", "AJAX"] },
   "Tools & Platforms": { icon: <GitBranch className="w-6 h-6 text-primary" />, list: ["Git/GitHub", "Docker", "Railway", "Postman", "VS Code"] },

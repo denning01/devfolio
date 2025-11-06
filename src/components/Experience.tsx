@@ -1,6 +1,12 @@
 import { Briefcase, Award } from "lucide-react";
 
 const experienceData = [
+    {
+    role: "Software Engineer",
+    company: "Hela Capital",
+    duration: "Present",
+    description: "Developing and debugging in-house systems for a dynamic fintech company. Working primarily with PHP and the Yii framework to build and maintain robust financial applications.",
+  },
   {
     role: "Software Engineer Intern",
     company: "Adanian LABS",
