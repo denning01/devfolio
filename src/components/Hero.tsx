@@ -22,8 +22,10 @@ export function Hero() {
   return (
     <section id="about" className="py-20 md:py-28">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-          <div className="lg:col-span-1 flex flex-col items-center text-center">
+        <div className="flex flex-col items-center text-center gap-12">
+          
+          {/* Name and Title Section */}
+          <div className="flex flex-col items-center text-center">
             <h1 className="text-4xl md:text-5xl font-headline font-bold text-foreground animate-text-glow mb-4">{personalInfo.name}</h1>
             <p className="text-primary mt-2 font-semibold text-base md:text-lg">{personalInfo.title}</p>
             <div className="flex mt-4 space-x-4">
@@ -41,12 +43,14 @@ export function Hero() {
               </a>
             </Button>
           </div>
-          <div className="lg:col-span-2 text-center md:text-left">
+
+          {/* About Me Section */}
+          <div className="w-full max-w-4xl text-center">
             <h2 className="text-3xl font-headline font-bold mb-6 text-primary">About Me</h2>
             <p className="text-lg text-foreground/80 leading-relaxed">
               {aboutMe}
             </p>
-            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm max-w-lg mx-auto">
                 <div className="flex items-center gap-3 justify-center sm:justify-start">
                     <Mail className="w-5 h-5 text-primary"/>
                     <a href={`mailto:${personalInfo.email}`} className="text-foreground hover:text-primary transition-colors">{personalInfo.email}</a>
@@ -61,6 +65,7 @@ export function Hero() {
                 </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>
